@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Side Module</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="navbar">
+        <div class="navbar-inner">
+            <div class="nav-action" id="nav-action">
+                <img src="./icons/download.svg" alt="">
+                <button onclick="downloadImage()">
+                    Save Image
+                </button>
+            </div>
+<div class="nav-action" id="nav-action">
+                <img src="./icons/find_path.svg" alt="" id="find-path-mode-svg">
+                <button onclick="findPathMode()" id="find-path-mode-button">
+                    Find Path
+                </button>
+            </div>
+<div class="nav-action " id="nav-action">
+                <img src="./icons/connect.svg" alt="" id="connect-mode-svg">
+                <button onclick="connectMode()" id="connect-mode-button">
+                    Connect
+                </button>
+            </div>
+<div class="nav-action" id="nav-action">
+                <img src="./icons/delete.svg" alt=""  id="delete-mode-svg">
+                <button onclick="deleteMode()" id="delete-mode-button">
+                    Delete
+                </button>
+            </div>
+<div class="nav-action" id="nav-action">
+                <img src="./icons/empty.svg" alt="">
+                <button onclick="clearNode()">
+                    Clear
+                </button>
+            </div>
+            </div>
+            <div id="current-mode-label" class="current-mode-label">
+            </div>
+        </div>
+    <div class="container" id="container">
+        <img src="./icons/background.png" alt="" id="background-image" style="width: 100vw; height: 100vh; overflow: hidden; display: block; pointer-events: none; z-index: -50;">
+
+        <form action="" id="form-node" class="form-node">
+            <div class="form-title">
+                <p>Create Node</p>
+
+                <div onclick="closeForm()" class="form-close">X</div>
+            </div>
+            <div class="form-input">
+                <input type="text"id="form-input-name" placeholder="Insert node name...">
+                <button type="submit">Create</button>
+            </div>
+        </form>
+
+        <form action="" id="form-connect" class="form-connect" >
+            <div class="form-title">
+                <p>Distance</p>
+
+                <div onclick="closeForm()" class="form-close">X</div>
+            </div>
+            <div class="form-input">
+                <input type="number"id="form-input-distance" placeholder="Insert connection distance...">
+                <button type="submit">Create</button>
+            </div>
+        </form>
+
+        <div class="layer node-layer" id="node-layer"></div>
+        <svg class="layer svg-layer" id="svg-layer"></svg>
+        <canvas id="canvas" class="canvas"></canvas>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
